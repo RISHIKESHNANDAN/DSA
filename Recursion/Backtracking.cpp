@@ -15,7 +15,7 @@ void printpermutation(string &str,int i){
     //backtracking
     swap(str[i],str[j]);
   }
-
+  
 }
 
 int main(){
